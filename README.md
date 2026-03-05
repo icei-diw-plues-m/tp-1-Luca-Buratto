@@ -8,8 +8,8 @@ Coloque aqui os seus dados
 
 ## Tela de inspeção com navegador
 
-![Print inspeção](showdown.png)
-![Print index html](printtrabalho.png)
+![Print inspeção](images/showdown.png)
+![Print index html](images/printtrabalho.png)
 
 
 ## Orientações sobre Linguagem MarkDown
