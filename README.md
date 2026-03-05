@@ -4,11 +4,12 @@
 ## Informações Gerais
 Coloque aqui os seus dados
 - Nome: Luca Buratto
-- Matricula:
+- Matricula: 918275
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Print inspeção](showdown.png)
+![Print index html](printtrabalho.png)
 
 
 ## Orientações sobre Linguagem MarkDown
